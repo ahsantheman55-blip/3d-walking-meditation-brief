@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D Walking Meditation: build brief for Codex</title>
+  <style>
+    body {
+      margin: 0 auto;
+      max-width: 44rem;
+      padding: 1.5rem 1.25rem 3rem;
+      background: #f6f0e4;
+      color: #1c1612;
+      font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.7;
+    }
+    h1, h2, h3 { color: #3b2218; line-height: 1.3; }
+    h1 { font-size: 2rem; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.5rem; margin: 2.2rem 0 0.75rem; padding-top: 0.6rem; border-top: 1px solid #c4b59a; }
+    h3 { font-size: 1.2rem; margin: 1.4rem 0 0.4rem; }
+    p, ul, ol { margin: 0 0 1rem; }
+    ul, ol { padding-left: 1.25rem; }
+    li { margin: 0.4rem 0; }
+    label { display: block; margin: 0 0 0.4rem; }
+    textarea#brief-box {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 16rem;
+      margin: 0 0 1.5rem;
+      padding: 0.75rem;
+      border: 2px solid #3b2218;
+      border-radius: 0.25rem;
+      background: #fffdf8;
+      color: #1c1612;
+      font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    button.copy-btn {
+      display: block;
+      width: 100%;
+      margin: 1rem 0;
+      padding: 1rem 1.25rem;
+      border: 3px solid #1c1612;
+      border-radius: 0.4rem;
+      background: #6b2a1f;
+      color: #fffdf8;
+      font-family: inherit;
+      font-size: 1.35rem;
+      font-weight: bold;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+    button.copy-btn:focus {
+      outline: 3px solid #1c1612;
+      outline-offset: 3px;
+    }
+    button.copy-btn:hover { background: #4e1e16; }
+    #copy-status {
+      min-height: 1.7em;
+      margin: 0.25rem 0 0.5rem;
+      font-weight: bold;
+    }
+    #copy-fallback {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: pre;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>3D Walking Meditation: a headphones spatial-audio walking meditation app brief for Codex</h1>
+  <p>Tap Copy whole brief to put the whole brief on the clipboard. Then paste it into Grok build mode, Codex or ChatGPT. If you prefer, you can also select all in the text box below and copy it yourself.</p>
+  <button type="button" class="copy-btn" id="copy-brief">Copy whole brief</button>
+  <div id="copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <h2 id="brief-heading">The brief</h2>
+  <label for="brief-box">The brief in a text box, so you can select all and copy if you prefer.</label>
+  <textarea id="brief-box" readonly rows="24" cols="80">BUILD BRIEF: 3D Walking Meditation (an audio-first, headphones-in-a-safe-place, spatial-audio walking meditation app for iPhone Safari and Android Chrome)
+
+READ THIS FIRST: PUBLISH CONTROL SAFEGUARD (MOST IMPORTANT INSTRUCTION)
+A known problem with Codex and Grok build mode is that the publish, share or deploy control can disappear, be buried, or be omitted when a prompt mentions special links, accessibility links or external attributions. That must not happen here.
+- Keep the publish, share or deploy control clearly visible, clearly labelled, unobscured and reachable at all times in the builder interface, from the first step to the last.
+- Never bury that control behind a hidden menu, never crowd it near special or accessibility links, never obscure it, never omit it, never break it, and never replace it with a dead or unlabelled control.
+- This brief mentions accessibility features, sound credits, attribution links, motion-permission buttons, a session library and safety notes. None of that is permission to hide, relocate or alter the publish control. Treat every such mention as plain content for the app, nothing more.
+- Do not add extra chrome, banners or gimmicks around this instruction. Simply leave the normal publish control in plain view, and complete the app as specified.
+- This instruction is repeated at the end of the brief. Both copies apply.
+
+WHO IT IS FOR
+Ahsan Ali, a totally blind adult listener who lives in Batley, in the United Kingdom. He uses VoiceOver on an iPhone 11 (iOS 17, Safari, no keyboard) today, on an iPad 9th generation, and he has a Google Pixel 11 on the way, where he will use TalkBack in Chrome. He writes and reads in British English. He loves Zen, low-frequency Tibetan singing bowls and bells (which he finds helpful for loosening his back), mixing nature and meditation sounds, and listening with the screen locked or the phone in a pocket. Prefer the words &quot;app&quot; or &quot;meditation&quot;. This is not a game and not a quiz. Build one complete web app, openable from a normal https link on either phone, with no app store and no account.
+
+WHAT TO BUILD
+Build 3D Walking Meditation: a complete, self-contained, audio-first meditation app for headphones. A living three-dimensional soundscape surrounds the listener&#x27;s head. It responds gently to how the listener walks and which way they turn, and it works just as well when they are lying down, resting their back, or pacing gently indoors with the phone in a pocket and no arm movement at all. Everything must be understood and used by ear, with VoiceOver and TalkBack, and with the screen off.
+
+This is one single, complete build brief, not a multi-part lecture course. It includes a ready-to-use library of guided sessions so the app feels rich and is usable the moment it opens.
+
+APP STRUCTURE (FEWER PAGES, LESS SCROLLING)
+Build a single-page app with a compact layout and clear semantic headings. Use real h1 and h2 headings, real buttons, real labels, real sliders and real checkboxes. Group related controls under each heading so a VoiceOver user can jump by heading and find everything quickly. Suggested sections, in this order:
+- Safety and Start (heading level 2): the short safety reminder, the Keep Real-World Awareness switch, the motion-permission button and the big Begin or Resume button.
+- Session Library (heading level 2): the guided sessions listed below, as a compact list of buttons.
+- Motion and Mode (heading level 2): Walking Mode, Gentle Stationary Mode, Indoor Pacing, drift speed, and Lock or Re-Centre Horizon.
+- Layers and Sliders (heading level 2): binaural, bowls, nature and the 3D scene elements, each with its own slider.
+- Breath and Voice (heading level 2): breath pattern, breath cue style, spoken guidance on or off.
+- Pocket and Lock Screen (heading level 2): the pocket-safe pause control, screen dim, and the honest background-audio note.
+- Credits and About (heading level 2): sound credits and licences.
+Keep the Pause or Resume control and the Begin control reachable without scrolling far. Do not use markdown tables, nested menus or modal dialogs that trap focus. Plain British English everywhere in the app text, with no em dashes.
+
+1. SAFE-PLACE HEADPHONES 3D SPATIAL AUDIO EXPERIENCE
+This app is designed explicitly for headphones used in a safe place.
+- At launch, show and speak a clear, brief safety reminder: use this app only in a safe, traffic-free space, such as a garden, a quiet room, a park path or an indoor pacing space. Never use it in or near traffic, near roads, near water edges, or anywhere you need to hear your surroundings to stay safe. The reminder must be short, calm and not repeated more than once per session.
+- Include an optional switch called Keep Real-World Awareness. When on, it applies a gentle master volume ceiling (a conservative default, adjustable by a slider) and reminds the listener that open-ear headphones or transparency mode are recommended if they are walking outdoors. Put this switch inside the Safety and Start section so it is found at once.
+- Use the Web Audio API PannerNode with panningModel set to &quot;HRTF&quot; to build a living 360-degree soundscape around the listener&#x27;s head. Place these sources at distinct azimuths, elevations and distances so the world feels wide, calm and alive: distant wind chimes (high and slightly to one side), gentle water streams (low and ahead, drifting), a forest breeze (wide, behind and above), temple bells (far, front and to one side), soft footsteps-in-nature resonance (close, low, near the feet), and warm singing bowls (centred, close and low).
+- Use the AudioListener position and orientation, and a gentle slow movement of some sources (a tiny orbit, a slow drift of a stream), so the field feels alive and never static. Add a very quiet convolution or simple feedback-delay reverb for a sense of space, kept optional and low in the mix.
+- Give each source its own simple on or off and its own slider inside the Layers and Sliders section, labelled in plain language, for example &quot;Distant wind chimes, volume&quot;.
+- Keep CPU use modest for an iPhone 11. Cap the number of simultaneous panned sources, reuse buffers, and avoid heavy convolution. If audio glitches, degrade gracefully by dropping the least important source first, and say so politely in a status message.
+
+2. RESPONSIVE TO WALKING PACE AND DIRECTION
+The app responds to pace and direction with deliberately gentle, smoothed changes. Nothing may jolt or startle.
+
+Walking pace detection
+- Use DeviceMotion accelerometer data to estimate step cadence. On iOS 17 Safari, DeviceMotionEvent.requestPermission() must be called from a user tap. Provide a clear button, &quot;Enable walking motion&quot;, with an explanation in one sentence, and handle granted, denied and unsupported cases with a calm, plain message. On Android Chrome the permission may not be needed, but keep the same button so the flow is the same.
+- Smooth the signal with a low-pass filter, detect peaks with a forgiving threshold and a minimum gap between steps, and compute a smoothed cadence in steps per minute. Use hysteresis so the app does not flip between states. Treat any single missed or doubled step as noise.
+- Behaviour: slow, deliberate steps deepen and widen the resonance (lower the filter cutoff on the nature bed slightly, increase reverb tail a little, widen the azimuth spread of the sources, and let the bowl swell breathe longer). Brisker steps lighten the rhythm (slightly higher filter cutoff, shorter swells, a little more air in the chimes). Pausing or standing still for a few seconds lets the soundscape settle into a serene still-point shimmer: a slow, quiet, sustained bloom of bowls and soft high partials with the footsteps fading away.
+- All changes must ramp over several seconds with AudioParam ramps, never snap.
+- Optionally play very soft footsteps-in-nature resonance in time with detected steps, with its own slider and an off switch. It must never become a metronome that pressures the walker.
+
+Direction and heading response
+- Use DeviceOrientation for heading. On iOS Safari, use webkitCompassHeading where available, and request permission with DeviceOrientationEvent.requestPermission() from a tap. On Android Chrome, use the absolute orientation event (deviceorientationabsolute) where available, and fall back to alpha with a note that it may drift.
+- Turning rotates the 3D sound field around the listener by gently updating the AudioListener orientation (or counter-rotating the source azimuths), so turning toward a distant stream or temple bell shifts it naturally from left to front to right. Smooth the heading and ignore tiny jitters.
+- Provide a one-tap &quot;Lock or Re-Centre Horizon&quot; button that sets the current heading as straight ahead and says so by a soft earcon and a short polite status message. Provide an optional &quot;Drift-free mode&quot; that freezes the sound field and ignores the magnetometer, for indoor use where the compass is noisy.
+- Handle a phone in a pocket: because orientation changes when the phone moves in a pocket, offer a pocket orientation hint, and let the listener choose &quot;Heading from phone&quot; or &quot;Fixed horizon&quot;.
+
+GENTLE TAP, STATIONARY AND LOW-MOVEMENT MODE (MANDATORY)
+This is required in every motion-controlled app for Ahsan, because he may use the app lying down, resting his back, or pacing gently indoors without holding the phone in his hand. Build it as a first-class mode, not an afterthought.
+- Offer Gentle Stationary Mode as a clearly labelled choice in the Motion and Mode section, and as the default fallback if motion permission is denied or no motion is detected.
+- In this mode the app provides an automatic gentle virtual-walk drift with three choices: Slow, Medium and Still. The listener moves through the soundscape without moving at all: sources slowly pass, a stream approaches and recedes, a temple bell drifts from one side to the other. Still holds the field in place and lets only the shimmer evolve.
+- Provide simple one-tap controls: a large Pause or Resume, a &quot;Nudge the walk faster&quot; and &quot;Nudge the walk slower&quot; pair, a &quot;Turn the world left&quot; and &quot;Turn the world right&quot; pair that rotates the field by a small angle, and Re-Centre. Every function that works by motion must also work by a plain tap.
+- Full 3D spatial immersion must work with zero arm or body movement required.
+- Indoor Pacing mode: slightly more tolerant cadence thresholds, shorter distance feel, and heading drift suppressed by default.
+
+3. FAVOURITE MEDITATION LAYERS (EACH WITH ITS OWN SLIDER, OFF BY DEFAULT)
+All layers in this section are OFF by default. When the listener turns one on, it fades in over a few seconds from silence. Each has its own individual slider, its own on or off switch, and a clear label. Remember each layer&#x27;s setting between visits using local storage, but start every new session with these layers off unless the chosen guided session specifically turns some on and says so aloud.
+
+Binaural beats and brainwave layers
+- Pure headphone binaural beats only, with clean stereo separation (the two carrier tones must be hard left and right, not panned into the 3D field, and not run through reverb or any effect that blurs the separation).
+- Four separate layers, each with its own slider and off by default: Delta (about 2 Hz difference), Theta (about 6 Hz), Alpha (about 10 Hz) and Low Beta for calm focus (about 14 Hz). Use a comfortable low carrier tone range (for example 100 to 200 Hz) with very gentle level.
+- A gentle Schumann-inspired low pulse (a soft, slow pulse near 7.83 Hz, presented as an amplitude pulse of a low, warm tone, with its own slider, off by default). Describe it in the app as Schumann-inspired and atmospheric, never as a scientific or medical claim.
+- Zero voices, zero subliminals, zero hidden messages anywhere in these layers. Add a short honest note in the About section: these layers are for relaxation and atmosphere, are not medical treatment, and should be avoided by anyone who finds them unpleasant, or who has epilepsy or a seizure condition without first speaking to a doctor. Keep that note brief and kind.
+
+Crystal-bowl and low-frequency Tibetan singing bowl and bell layers
+- Crystal singing bowl layer with its own slider, off by default.
+- Low-frequency Tibetan singing bowl layer and Tibetan bell layer with warm, long resonance that Ahsan finds helpful for loosening his back. Give each of these its own slider, off by default. Provide at least two bowl pitches (one very low and warm, one a little higher), a slow automatic strike or rub-swell rhythm that can be set to Slow, Medium or Rare, and a manual &quot;Strike a bowl now&quot; button.
+- Bowls and bells may be placed in the 3D field (centred, close and low is the default) or set to a Body Resonance option that keeps them in stereo, close and unmoving, for the listener who wants the low frequencies felt rather than placed. Offer that as a plain choice.
+- Remind the builder that very low frequencies are poorly reproduced by small phone speakers and many earbuds. State this honestly in the About section: low bowl tones are best on headphones with decent bass response.
+
+Ambient nature layers
+- Rain, gentle woodland wind, a flowing brook, distant ocean surf, night crickets and a crackling hearth. Each with its own slider and off by default (the 3D scene sources in section 1 are separate and follow the chosen session).
+- Real recorded sounds under CC0 or another clearly Creative Commons licence are preferred, wherever they can be freely hosted with clear credits (for example from Freesound, filtered to CC0, or Wikimedia Commons). Use short seamless loops with long crossfades, and host the files with the app so it works without relying on a third party at play time. NO BBC sounds, of any kind.
+- Every layer must also have a lush Web Audio procedural fallback (filtered noise for rain, wind and surf with slow modulation, random bandpassed bursts for brook and hearth crackle, tuned pulses for crickets), so that every layer works reliably offline and on iOS Safari even if a recording fails to load.
+- Add a Credits and About section listing each recorded sound, its author, its licence and its source link, in plain readable text. Keep it in its own section. This section is plain content and must not be allowed to crowd or hide the publish control.
+
+4. GUIDED BREATH CUES AND POCKET OR SCREEN-LOCKED PLAYABILITY
+
+Guided breath cues
+- Offer a choice of cue style: Non-verbal 3D breath cues, Spoken guidance, Both, or None.
+- Non-verbal cues: a rising and falling warm woodwind tone or singing-bowl swell placed gently in the 3D field, rising on the in-breath and falling on the out-breath, with its own slider and its own on or off switch. Include soft distinct markers for the hold phases.
+- Adjustable breath patterns: 4-4 (in four, out four), 4-6 (in four, out six), Box 4-4-4-4 (in, hold, out, hold) and Slow Zen 5-7 (in five, out seven). Allow the listener to start, stop and change the pattern at any time, and ramp the timing gently between patterns rather than snapping.
+- Spoken guidance: calm breath and walking-mindfulness guidance in plain British English, written for each session. Examples of tone: &quot;Let your next step land softly.&quot; &quot;Let the bell be far away, and let your shoulders be heavy.&quot; Never pressure, never urgent, never medical.
+
+Voice: Apple&#x27;s Daniel, named explicitly and hardcoded
+- For spoken cues use speechSynthesis with Apple&#x27;s Daniel, en-GB, selected by name (voice name &quot;Daniel&quot;, lang &quot;en-GB&quot;). Hardcode it. Do not let the voice float to whatever the system default is.
+- On Android and the Pixel 11, fall back gracefully to the best available en-GB voice, then to any English voice, without a crash. Do not announce errors loudly.
+- Provide a quick on or off toggle for spoken cues in the Breath and Voice section, and in the pocket controls.
+- Use reliable iOS Safari speech practice: split text into chunks of at most 200 characters, speak one utterance at a time, queue the next on the end event, add a watchdog timer that cancels and moves on if an utterance stalls, and unlock audio and speech from a Play or Begin tap. Keep visible status text in an aria-live=&quot;polite&quot; region. No naughty VoiceOver tricks: do not steal focus, do not fight the screen reader, do not move focus unexpectedly, and do not rely on custom touch gestures that VoiceOver intercepts, except for the pocket-safe gesture below, which must be an opt-in mode with a plain button fallback.
+- Keep spoken cues sparse. Silence is part of meditation.
+
+Screen-locked and pocket guidance
+- Use the Media Session API (navigator.mediaSession metadata, and play, pause and stop action handlers) so lock-screen and headphone controls can play and pause, on both iOS and Android.
+- Use continuous Web Audio keep-alive best practice: one long-running AudioContext kept running by a continuous, very quiet bed (the nature or shimmer bed doubles as this), resume the context on every user gesture and on visibilitychange, and consider a looping silent HTML audio element as an additional keep-alive on iOS. Do not rely on timers alone.
+- Be honest in the app. Add a short, calm note in the Pocket and Lock Screen section: on iPhone, web audio may pause or stop when the screen locks or the browser goes to the background, particularly for long sessions, and speech synthesis and motion sensors may stop when the screen is locked. Walking pace and heading may not update with the screen locked. Say what does work (audio can often continue, and lock-screen controls usually appear) and what may not, and suggest the screen-dim approach below as the most reliable method. Do not over-promise.
+- Pocket-safe mode: a screen-dim, pocket-safe mode that shows a nearly black, high-contrast screen with one very large Pause or Resume area filling most of the screen, so a pocketed or hand-held phone is not triggered by accident. Use a deliberate gesture to pause or resume (for example, a double tap, or a press and hold of about one second) with a soft earcon and a short spoken confirmation. Ignore single accidental taps and edge touches. Provide an easy, plainly labelled way back to the full controls, and keep that exit reachable by VoiceOver. Request a screen wake lock where supported so the screen does not lock mid-session, and explain that this uses more battery.
+- Include a gentle session timer (10, 20, 30 or 45 minutes, or open-ended) with a slow fade-out and a soft closing bell, and a plain spoken closing in Apple&#x27;s Daniel.
+
+GUIDED SESSION LIBRARY
+Offer these five guided sessions as compact buttons in the Session Library section. Each has a short plain description, a default length, and a set of defaults for layers (turning layers on only when the session description says so, and always announcing it). The listener can adjust any slider after starting.
+- Safe-Space Slow Walk: a gentle, general-purpose walk for a garden, a quiet room or a park path. Wind chimes, a far stream and soft breeze in 3D, light spoken mindfulness cues, breath pattern 4-6. About 15 minutes.
+- Zen Kinhin Mindful Stride: slow walking meditation in the Zen kinhin tradition. A very slow cadence is encouraged, with a soft temple bell at the start and end, a quiet footstep resonance, sparse spoken cues about the weight of each step, and breath pattern Slow Zen 5-7. About 20 minutes.
+- Breathing Horizon: a breath-led session where the 3D breath cue is the main thing. A wide, quiet horizon of far wind and distant surf, with the woodwind breath cue rising and falling in front of the listener, breath pattern Box 4-4-4-4 or 4-4 by choice. About 12 minutes.
+- Deep Rest and Back-Loosening Bowl Walk: for lying down, resting the back, or pacing very slowly indoors. Gentle Stationary Mode with Slow drift, the low-frequency Tibetan bowl and bell layers on at a comfortable level (announced aloud), a soft hearth or rain bed, and long slow breath pattern 4-6. About 30 minutes. Include a short kind note that the bowl layers are for relaxation, not treatment, and to stop if anything hurts or feels wrong.
+- Pure Soundscape Free Walk: no spoken guidance and no breath cues. Only the living 3D soundscape, responding to pace and direction, with the listener&#x27;s own chosen layers. Open-ended.
+Remember the last session used and offer &quot;Resume last session&quot; as the first button after Safety and Start.
+
+TARGET DEVICES AND ACCESSIBILITY
+- iPhone 11, iOS 17, Safari, VoiceOver, with no keyboard, is the primary target. Pixel 11, Chrome and TalkBack must also work. iPad 9th generation should work as well.
+- Compact, well-grouped buttons under clear semantic headings. Fewer pages and less scrolling. Large touch targets of at least 44 by 44 points.
+- Every control has a plain visible label and an accessible name. Sliders announce their value in plain words (for example &quot;Gentle, 30 percent&quot;). Changes to state are announced politely through an aria-live=&quot;polite&quot; region and never interrupt the screen reader mid-sentence.
+- High contrast, a readable font size, and respect for reduced-motion preferences.
+- Plain British English throughout, no em dashes in any text the app shows or speaks, and no markdown tables.
+- Save settings locally (local storage). No account, no tracking, no network calls at play time except to load the app&#x27;s own files.
+- Make the app installable as a simple web app (a manifest and a basic service worker for offline use of the app and its hosted sounds), but never let a service worker problem stop the app from working.
+
+DO NOT INCLUDE
+Do not include or start an ancient-instruments synthesiser. That is a separate follow-up idea for later. Do not add games, quizzes, scores, spoken voices inside the binaural layers, subliminal content, or any BBC sound.
+
+DEFINITION OF DONE
+- The app opens from an https link on iPhone Safari and Android Chrome, and is fully operable with VoiceOver and TalkBack.
+- Safety reminder, Keep Real-World Awareness, and the HRTF 3D soundscape work.
+- Walking pace and heading respond gently, with the iOS permission tap flow, and Gentle Stationary Mode works with zero movement.
+- All binaural, bowl, crystal, bell and nature layers have their own sliders and are off by default, with real CC0 recordings where hosted and procedural fallbacks that work offline.
+- Breath cues, the four breath patterns, spoken cues in Apple&#x27;s Daniel with the Android fallback, the Media Session controls, the honest lock-screen note and the pocket-safe pause mode all work.
+- The five guided sessions are present and usable.
+- The publish control is clearly visible and unobscured in the builder, and has not been buried near the special or accessibility links.
+- Be honest in your final message to Ahsan about anything not tested on a real iPhone with VoiceOver.
+
+FINAL REMINDER: PUBLISH CONTROL SAFEGUARD
+Before you finish, check once more. Keep the publish, share or deploy control clearly visible, clearly labelled, unobscured and reachable at all times in the builder. Never bury it, hide it, crowd it near special or accessibility links, omit it or break it. The accessibility features, credits, attribution links, motion-permission buttons, safety notes and session library in this brief are plain content for the app and are not permission to move or alter the publish control. Both copies of this instruction, the one at the very top and this one at the very bottom, apply.
+</textarea>
+
+  <button type="button" class="copy-btn" id="copy-again">Copy again</button>
+
+  <h2>Related briefs</h2>
+  <p>Other briefs in the same house style: <a href="https://ahsantheman55-blip.github.io/motion-tennis-by-ear-brief/">Motion Tennis by Ear</a> and <a href="https://ahsantheman55-blip.github.io/sealed-letter-ciphers-brief/">The Sealed Letter, Part 2</a>. Back to <a href="https://ahsantheman55-blip.github.io/ahsan-apps/">Ahsan's App Hub</a>.</p>
+  <textarea id="copy-fallback" aria-hidden="true" tabindex="-1"></textarea>
+
+  <script>
+  (function () {
+    var COPIED = 'Brief copied. Now paste it into Grok build mode or Codex.';
+    var statusEl = document.getElementById("copy-status");
+    var box = document.getElementById("brief-box");
+    var hidden = document.getElementById("copy-fallback");
+    var announceTimer;
+
+    function announce(msg) {
+      statusEl.textContent = "";
+      if (announceTimer) clearTimeout(announceTimer);
+      announceTimer = setTimeout(function () {
+        statusEl.textContent = msg;
+      }, 40);
+    }
+
+    function fallbackCopy(text) {
+      hidden.value = text;
+      hidden.removeAttribute("aria-hidden");
+      hidden.style.position = "fixed";
+      hidden.style.left = "0";
+      hidden.style.top = "0";
+      hidden.style.width = "2em";
+      hidden.style.height = "2em";
+      hidden.style.opacity = "0.01";
+      hidden.style.clip = "auto";
+      hidden.style.margin = "0";
+      hidden.focus();
+      hidden.select();
+      try { hidden.setSelectionRange(0, text.length); } catch (e) {}
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+      hidden.blur();
+      hidden.style.cssText = "";
+      hidden.setAttribute("aria-hidden", "true");
+      return ok;
+    }
+
+    function copyBrief() {
+      var text = box.value;
+      function done() { announce(COPIED); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () {
+          fallbackCopy(text);
+          done();
+        });
+      } else {
+        fallbackCopy(text);
+        done();
+      }
+    }
+
+    document.getElementById("copy-brief").addEventListener("click", copyBrief);
+    document.getElementById("copy-again").addEventListener("click", copyBrief);
+  })();
+  </script>
+</body>
+</html>
